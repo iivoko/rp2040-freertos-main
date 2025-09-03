@@ -1,0 +1,42 @@
+"C:\Program Files\JetBrains\CLion 2023.3.4\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - MinGW Makefiles" -S C:\Users\Iivo\Desktop -B C:\Users\Iivo\Desktop\cmake-build-debug
+CMake Deprecation Warning:
+  Support for "Extra Generators" like
+
+    CodeBlocks
+
+  is deprecated and will be removed from a future version of CMake.  IDEs may
+  use the cmake-file-api(7) to view CMake-generated project build trees.
+
+
+Using PICO_SDK_PATH from environment ('C:\Program Files\Pico\Pico SDK v1.5.0\pico-sdk')
+PICO_SDK_PATH is C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk
+Defaulting PICO_PLATFORM to rp2040 since not specified.
+Defaulting PICO platform compiler to pico_arm_gcc since not specified.
+PICO compiler is pico_arm_gcc
+Build type is Debug
+Using regular optimized debug build (set PICO_DEOPTIMIZED_DEBUG=1 to de-optimize)
+PICO target board is pico_w.
+Using CMake board configuration from C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/src/boards/pico_w.cmake
+Using board configuration from C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/src/boards/include/boards/pico_w.h
+-- Found Python3: C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0/python3.11.exe (found version "3.11.9") found components: Interpreter 
+TinyUSB available at C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040; enabling build support for USB.
+Compiling TinyUSB with CFG_TUSB_DEBUG=1
+BTstack available at C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/lib/btstack
+cyw43-driver available at C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/lib/cyw43-driver
+Pico W Bluetooth build support available.
+lwIP available at C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/lib/lwip
+Pico W Wi-Fi build support available.
+mbedtls available at C:/Program Files/Pico/Pico SDK v1.5.0/pico-sdk/lib/mbedtls
+-- Configuring done (2.4s)
+CMake Error at CMakeLists.txt:25 (add_executable):
+  Cannot find source file:
+
+    main.c
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+  .f95 .f03 .hip .ispc
+
+
+-- Generating done (0.3s)
+CMake Generate step failed.  Build files cannot be regenerated correctly.
